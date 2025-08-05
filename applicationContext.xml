@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <bean class="com.durga.Address" id="addid">
+  
+     <constructor-arg value="The Bhawani House"></constructor-arg>
+     <constructor-arg value="9"></constructor-arg>  
+     <constructor-arg value="495452"></constructor-arg>
+  
+    </bean>
+    
+    <bean class="com.durga.Student" id="stdid">
+    
+    <constructor-arg value="Durga"></constructor-arg>
+    <constructor-arg value="101"></constructor-arg>
+    <constructor-arg ref="addid"></constructor-arg>
+    
+    </bean>
+
+</beans>
